@@ -41,7 +41,7 @@ rostopic pub -1 /RosAria/cmd_vel geometry_msgs/Twist '[0.1, 0.0, 0.0]' '[0.0, 0.
 
 ## **How to install other ROS related packages?**
 
-1. Install arm-ros-config (**urdf, launch files for MobileRobots):  
+1. Install arm-ros-config (urdf, launch files for MobileRobots):  
 a) Be sure to have already installed ROS and set up catkin workspace,  
 b) Install  arm-ros-config:  
 cd ~/catkin_ws/src  
