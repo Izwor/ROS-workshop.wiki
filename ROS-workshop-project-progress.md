@@ -1,5 +1,3 @@
-Welcome to the ROS-workshop wiki!
-
 What we have already prepared:
 
 1. Instalation and configuration of ROS Kinetic on Linux. 
